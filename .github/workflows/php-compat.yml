@@ -18,7 +18,7 @@ jobs:
       matrix:
         php: ['8.3', '8.4', '8.5']
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - uses: shivammathur/setup-php@v2
         with:
@@ -40,7 +40,7 @@ jobs:
     name: PHPCompatibilityWP (8.3-8.5)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - uses: shivammathur/setup-php@v2
         with:
@@ -53,6 +53,9 @@ jobs:
           mkdir -p "$RUNNER_TEMP/phpcs" && cd "$RUNNER_TEMP/phpcs"
           composer init --no-interaction --name=ci/phpcs
           composer config allow-plugins.dealerdirect/phpcodesniffer-composer-installer true
+          # PHPCompatibility 10 (PHP 8.x sniffs) is only published as an alpha.
+          composer config minimum-stability alpha
+          composer config prefer-stable true
           composer require --no-interaction --no-progress \
             phpcompatibility/phpcompatibility-wp:3.0.0-alpha3 \
             dealerdirect/phpcodesniffer-composer-installer:^1.0
