@@ -5,7 +5,7 @@
  * Description: Exposes WordPress as an MCP server with API key authentication and scoped permissions.
  * Version: 0.3.1
  * Requires at least: 6.9
- * Tested up to: 7.2
+ * Tested up to: 7.3
  * Requires PHP: 8.3
  * Author: PICOT
  * Author URI: https://picot.tokyo/
