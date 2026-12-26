@@ -3,7 +3,7 @@
  * Plugin Name: Picot MCP
  * Plugin URI: https://github.com/tsubu/picot-mcp
  * Description: Exposes WordPress as an MCP server with API key authentication and scoped permissions.
- * Version: 0.3.1
+ * Version: 0.3.2
  * Requires at least: 6.9
  * Tested up to: 7.3
  * Requires PHP: 8.0
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'PICOT_MCP_VERSION', '0.3.1' );
+define( 'PICOT_MCP_VERSION', '0.3.2' );
 define( 'PICOT_MCP_FILE', __FILE__ );
 define( 'PICOT_MCP_PATH', plugin_dir_path( __FILE__ ) );
 define( 'PICOT_MCP_URL', plugin_dir_url( __FILE__ ) );

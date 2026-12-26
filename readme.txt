@@ -4,7 +4,7 @@ Tags: mcp, ai, abilities, rest-api, api
 Requires at least: 6.9
 Tested up to: 7.3
 Requires PHP: 8.0
-Stable tag: 0.3.1
+Stable tag: 0.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -53,6 +53,10 @@ No. Install and update are limited to packages from wordpress.org. There is no Z
 No. Keys are stored as irreversible hashes. Copy the plaintext when it is issued, or create a new key.
 
 == Changelog ==
+
+= 0.3.2 =
+* Lowered the minimum PHP version to 8.0 (Composer platform check updated to match).
+* Tested up to WordPress 7.3.
 
 = 0.3.1 =
 * Advertise tools.listChanged so MCP clients (e.g. Cursor) refresh product tools after reconnect
